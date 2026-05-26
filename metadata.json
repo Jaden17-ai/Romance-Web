@@ -1,0 +1,6 @@
+{
+  "name": "Our Monthiversary Memory Book",
+  "description": "A heart-warming 2-month anniversary website filled with sweet memories, interactive letters, background music, customizable layouts, and a dedicated couples lockbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
